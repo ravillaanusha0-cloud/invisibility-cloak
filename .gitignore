@@ -1,21 +1,29 @@
-.venv/
-venv/
+
+# Python
 __pycache__/
 *.py[cod]
-.DS_Store
+*.pyo
 
-# Local video exports, background images, and source footage.
-/exports/
-*.mov
-*.MOV
-*.mp4
-*.MP4
-*.heic
-*.HEIC
+# Virtual environments
+.venv/
+venv/
 
-# Local credentials and editor files.
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment variables
 .env
 .env.*
 !.env.example
+
+# Editors
 .vscode/
 .idea/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
